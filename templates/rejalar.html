@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDo ni rejalari</title>
+</head>
+<body>
+<a href="/">Bosh sahifa</a>
+<h1>Hamma rejalar qigani</h1>
+<hr>
+  {% for reja in rejalar %}
+    <p>
+        {{forloop.counter}}.
+        <a href="/reja/{{reja.id}}">{{reja.batafsil}}</a>
+    </p>
+  {% endfor %}
+
+<hr>
+<h2>Yangi record qo'shish</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button>Qo'shish</button>
+
+</form>
+
+</body>
+</html>

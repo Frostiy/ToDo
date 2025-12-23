@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDo 3-kurs kamida</title>
+</head>
+<a href="/">Bosh sahifa</a>
+<body>
+
+  {% for kurs in kurslar %}
+    <p>
+        {{forloop.counter}}.
+        <a href="/kurs/{{kurs.id}}">{{kurs.ism}}</a>
+    </p>
+  {% endfor %}
+
+</body>
+</html>
